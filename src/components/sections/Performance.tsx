@@ -110,7 +110,7 @@ export default function Performance() {
                             </div>
                         </div>
 
-                        <div className="h-[350px] w-full">
+                        <div className="h-[350px] w-full min-w-0">
                             <ResponsiveContainer width="100%" height="100%">
                                 <AreaChart data={chartData}>
                                     <defs>

@@ -25,7 +25,7 @@ const plans = [
     },
     {
         name: "Trailing Cautious",
-        price: "$200",
+        price: "$1000",
         period: "Min Deposit",
         description: "Key Features",
         features: [
@@ -36,7 +36,8 @@ const plans = [
             "Volatility-Based trailing stop",
             "Optimized for capital preservation",
             "Trade on MT5",
-            "Free updates"
+            "Free updates",
+            "50% Loss Sharing"
         ],
         featured: true
     }

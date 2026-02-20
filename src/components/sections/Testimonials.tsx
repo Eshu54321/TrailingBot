@@ -6,33 +6,51 @@ import { Star } from "lucide-react";
 
 const testimonials = [
     {
-        name: "Alex R.",
-        role: "Crypto Trader",
-        content: "TrailingBot completely changed how I trade. I used to stare at charts for hours, now I just set my parameters and let the AI do the work.",
+        name: "Rajesh Kumar",
+        role: "Forex Trader (India)",
+        content: "I've tried many bots, but TrailingBot's accuracy on XAUUSD is unmatched. It handles volatility perfectly.",
         rating: 5
     },
     {
-        name: "Sarah L.",
-        role: "Aggressive Investor",
-        content: "The execution speed is unmatched. I've tried other bots, but nothing comes close to the precision I get here.",
+        name: "Sarah Jenkins",
+        role: "Pro Trader (USA)",
+        content: "The risk management features are institutional grade. I can sleep soundly knowing my drawdown is capped.",
         rating: 5
     },
     {
-        name: "Michael K.",
-        role: "Portfolio Manager",
-        content: "Institutional grade tools for retail traders. The risk management features alone are worth the subscription.",
+        name: "Rahim Ahmed",
+        role: "Crypto Investor (Bangladesh)",
+        content: "Excellent automation. It catches moves I would definitely miss manually. Highly recommended for busy professionals.",
         rating: 5
     },
     {
-        name: "Jessica T.",
-        role: "Day Trader",
-        content: "I was skeptical about AI trading, but after 3 months, my PnL speaks for itself. The setup was incredibly easy.",
+        name: "Bikash Gurung",
+        role: "Algo Trader (Nepal)",
+        content: "Setup was instant. The MT5 integration is seamless, and the monthly returns have been consistent.",
         rating: 5
     },
     {
-        name: "David W.",
-        role: "Tech Entrepreneur",
-        content: "A beautifully designed platform that actually delivers results. The mobile dashboard is a game changer.",
+        name: "Priya Sharma",
+        role: "Financial Analyst (India)",
+        content: "Finally, a bot that doesn't just martingale blindly. The strategy is smart and adapts to market conditions.",
+        rating: 5
+    },
+    {
+        name: "Michael Chen",
+        role: "Day Trader (Singapore)",
+        content: "I started with the Cautious plan and moved to Enhancer. The results speak for themselves. Great support team too.",
+        rating: 5
+    },
+    {
+        name: "Sudipta Ghosh",
+        role: "Portfolio Manager (India)",
+        content: "Managing multiple accounts used to be a headache. TrailingBot made it effortless.",
+        rating: 5
+    },
+    {
+        name: "Sita Rai",
+        role: "Forex Enthusiast (Nepal)",
+        content: "Best investment I've made this year. The dashboard is clear, and the profits are real.",
         rating: 5
     }
 ];

@@ -65,6 +65,7 @@ export default function Navbar() {
                                 src="/Horizontal logo.png"
                                 alt="TrailingBot Logo"
                                 fill
+                                sizes="(max-width: 768px) 100vw, 160px"
                                 className="object-contain"
                                 priority
                             />

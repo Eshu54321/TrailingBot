@@ -23,10 +23,11 @@ export async function POST(request: Request) {
         }
 
         // Configure Nodemailer Transporter
+        const port = Number(process.env.SMTP_PORT) || 587;
         const transporter = nodemailer.createTransport({
             host: process.env.SMTP_HOST,
-            port: Number(process.env.SMTP_PORT) || 587,
-            secure: false, // true for 465, false for other ports
+            port: port,
+            secure: port === 465, // true for 465, false for other ports
             auth: {
                 user: process.env.SMTP_USER,
                 pass: process.env.SMTP_PASS,
@@ -35,8 +36,8 @@ export async function POST(request: Request) {
 
         // Email Options
         const mailOptions = {
-            from: `"${name}" <${process.env.SMTP_USER}>`, // Sender address (must be authenticated user usually)
-            to: process.env.CONTACT_EMAIL || process.env.SMTP_USER, // Receiver address
+            from: `"${name}" <${process.env.SMTP_USER}>`,
+            to: process.env.CONTACT_EMAIL || process.env.SMTP_USER,
             replyTo: email,
             subject: `New Contact from TrailingBot: ${name}`,
             text: `Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`,
@@ -56,10 +57,10 @@ export async function POST(request: Request) {
             { message: 'Email sent successfully' },
             { status: 200 }
         );
-    } catch (error) {
+    } catch (error: any) {
         console.error('Email sending error:', error);
         return NextResponse.json(
-            { error: 'Failed to send email' },
+            { error: 'Failed to send email', details: error.message },
             { status: 500 }
         );
     }

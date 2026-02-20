@@ -54,6 +54,7 @@ export default function Preloader() {
                     src="/icon.png"
                     alt="TrailingBot Loading"
                     fill
+                    sizes="(max-width: 768px) 128px, 192px"
                     className="object-contain"
                     priority
                 />
