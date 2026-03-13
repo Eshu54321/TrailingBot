@@ -19,7 +19,8 @@ const plans = [
             "Volatility-Based trailing stop",
             "Optimized for capital preservation",
             "Trade on MT5",
-            "Free updates"
+            "Free updates",
+            "Withdrawal Limit: Max 20% per month"
         ],
         featured: false
     },
@@ -37,7 +38,8 @@ const plans = [
             "Optimized for capital preservation",
             "Trade on MT5",
             "Free updates",
-            "50% Loss Sharing"
+            "50% Loss Sharing",
+            "Withdrawal Limit: Max 20% per month"
         ],
         featured: true
     }
